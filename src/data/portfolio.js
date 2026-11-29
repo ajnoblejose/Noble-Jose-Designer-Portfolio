@@ -7,8 +7,8 @@ export const personalInfo = {
   location: "Kerala, India",
   email: "ajninck@gmail.com",
   phone: "+91 963 362 3389",
-  tagline: "Making the complex simple. Making the simple meaningful.",
-  bio: "Product Designer with 4+ years of experience creating intuitive digital products at the intersection of design, technology and human behaviour.",
+  tagline: "In a world built by machines, I design for humans.",
+  bio: "Turning complex technologies into intuitive digital experiences, with curiosity, creativity and a little human instinct.",
   availability: "Available for work",
   links: {
     linkedin: "https://www.linkedin.com/in/ajnoblejose/",

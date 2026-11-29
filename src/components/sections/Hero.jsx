@@ -41,11 +41,11 @@ export default function Hero() {
           as="h1"
           className="text-4xl sm:text-5xl md:text-6xl lg:text-[76px] xl:text-[84px] font-bold tracking-tight text-[var(--text-primary)] leading-[1.08] mb-14 sm:mb-20"
         >
-          Making the complex{' '}
-          <span className="text-[#5938F5] dark:text-[#785AFF]">simple</span>.
-          <br />
-          Making the simple{' '}
-          <span className="text-[#5938F5] dark:text-[#785AFF]">meaningful</span>.
+          In a world built by{' '}
+          <span className="text-[#757575] dark:text-[#9E9E9E]">machines</span>{' '}
+          <br className="hidden lg:inline" />
+          I design for{' '}
+          <span className="text-[#5938F5] dark:text-[#785AFF]">humans</span>.
         </ScrollRevealItem>
 
         {/* Bottom split: Description at bottom left, Actions at bottom right */}
