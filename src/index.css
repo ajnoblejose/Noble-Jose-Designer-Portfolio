@@ -1,5 +1,14 @@
 @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
 
+@font-face {
+  font-family: 'Redaction 35';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url('/fonts/redaction-35-latin-400-normal.woff2') format('woff2'),
+       url('/fonts/redaction-35-latin-400-normal.woff') format('woff');
+}
+
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
@@ -14,7 +23,7 @@
   --accent: #5938F5;
   --border: #E5E5E3;
   --border-subtle: rgba(0, 0, 0, 0.06);
-  --nav-blur: rgba(248, 248, 247, 0.82);
+  --nav-blur: rgba(255, 255, 255, 0.5);
 }
 
 .dark {
@@ -27,7 +36,7 @@
   --accent: #785AFF;
   --border: #262626;
   --border-subtle: rgba(255, 255, 255, 0.08);
-  --nav-blur: rgba(13, 13, 13, 0.82);
+  --nav-blur: rgba(8, 11, 10, 0.5);
 }
 
 * {

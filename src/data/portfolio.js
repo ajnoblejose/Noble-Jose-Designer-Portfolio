@@ -7,8 +7,8 @@ export const personalInfo = {
   location: "Kerala, India",
   email: "ajninck@gmail.com",
   phone: "+91 963 362 3389",
-  tagline: "In a world built by machines, I design for humans.",
-  bio: "Turning complex technologies into intuitive digital experiences, with curiosity, creativity and a little human instinct.",
+  tagline: "Hey there, I'm Noble Jose.",
+  bio: "A Product Designer making sense of complex problems, curious humans and increasingly intelligent machines.",
   availability: "Available for work",
   links: {
     linkedin: "https://www.linkedin.com/in/ajnoblejose/",

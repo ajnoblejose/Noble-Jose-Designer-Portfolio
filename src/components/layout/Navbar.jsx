@@ -107,7 +107,7 @@ export default function Navbar() {
   };
 
   return (
-    <header className="fixed top-0 left-0 right-0 z-50 w-full border-b border-[var(--border)] bg-[var(--nav-blur)] backdrop-blur-[16px] transition-colors duration-200">
+    <header className="fixed top-0 left-0 right-0 z-50 w-full border-b border-black/[0.06] dark:border-white/[0.08] bg-[rgba(255,255,255,0.5)] dark:bg-[rgba(8,11,10,0.5)] backdrop-blur-[20px] backdrop-saturate-[150%] transition-colors duration-200">
       <nav
         role="navigation"
         aria-label="Main Navigation"
@@ -185,7 +185,7 @@ export default function Navbar() {
       {mobileMenuOpen && (
         <div
           id="mobile-navigation"
-          className="md:hidden border-b border-[var(--border)] bg-[var(--bg-card)]/95 backdrop-blur-[16px] px-6 py-4 flex flex-col gap-2 animate-in fade-in slide-in-from-top-2 duration-150"
+          className="md:hidden border-b border-black/[0.06] dark:border-white/[0.08] bg-[rgba(255,255,255,0.92)] dark:bg-[rgba(8,11,10,0.92)] backdrop-blur-[20px] backdrop-saturate-[150%] px-6 py-4 flex flex-col gap-2 animate-in fade-in slide-in-from-top-2 duration-150"
         >
           {navItems.map((item) => {
             const isActive = activeSection === item.id;
