@@ -37,7 +37,10 @@ export default function SelectedWork() {
           stagger={0.1}
           className="grid grid-cols-1 md:grid-cols-2 gap-x-6 gap-y-12"
         >
-          {projects.map((project) => (
+          {projects
+            .filter((project) => project.featured !== false)
+            .slice(0, 4)
+            .map((project) => (
             <ScrollRevealItem as="article" key={project.id}>
               <Link
                 to={`/work/${project.id}`}

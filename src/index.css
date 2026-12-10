@@ -1,4 +1,5 @@
 @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap');
 
 @font-face {
   font-family: 'Redaction 35';
@@ -81,4 +82,48 @@ hr.editorial-rule {
   border-top: 1px solid var(--border);
   margin-top: 0;
   margin-bottom: 0;
+}
+
+/* Scoped TrailOS Living Atlas Theme Variables & Contour Texture */
+.trailos-case-study {
+  --t-bg: #faf9f5;
+  --t-paper: #f5f0e5;
+  --t-panel: #fffdf7;
+  --t-ink: #293c31;
+  --t-muted: #536449;
+  --t-line: #d1d5c7;
+  --t-forest: #293c31;
+  --t-fern: #c1cda0;
+  --t-clay: #a34f39;
+  --t-dark: #142019;
+  --t-focus: #345e84;
+  --t-shadow: 0 24px 60px rgba(20, 32, 25, 0.1);
+}
+
+.dark .trailos-case-study {
+  --t-bg: #142019;
+  --t-paper: #1d2d24;
+  --t-panel: #203127;
+  --t-ink: #f5f0e5;
+  --t-muted: #b9c6b1;
+  --t-line: #52634e;
+  --t-focus: #abcdef;
+  --t-shadow: 0 24px 60px rgba(0, 0, 0, 0.25);
+}
+
+.trailos-contour-bg {
+  position: relative;
+  isolation: isolate;
+}
+
+.trailos-contour-bg::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  opacity: 0.20;
+  background: repeating-radial-gradient(ellipse at 94% 9%, transparent 0 21px, #c1cda0 22px 23px, transparent 24px 39px);
+  mask-image: linear-gradient(90deg, transparent 5%, #000 85%);
+  -webkit-mask-image: linear-gradient(90deg, transparent 5%, #000 85%);
+  pointer-events: none;
 }

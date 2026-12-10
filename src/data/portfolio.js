@@ -334,4 +334,21 @@ export const projects = [
       "Helped clinicians track patient progress with measurable data and improved patient rehabilitation compliance.",
     tags: ["Healthcare", "Clinic Management", "Patient Recovery", "Data Visualization"],
   },
+  {
+    id: "trailos",
+    title: "TrailOS",
+    subtitle: "An offline-first wilderness companion connecting planning, navigation and the natural world.",
+    category: "Mobile · Outdoor UX · Systems",
+    year: "2026",
+    client: "Self-initiated concept",
+    role: "Product design direction, UX/UI & systems",
+    duration: "Concept & prototype",
+    image: "/trailos/assets/TrailOS_Portfolio_Cover.png",
+    tools: ["Figma", "Design Systems", "Offline UX", "Interactive Prototyping"],
+    accent: "#16866B",
+    featured: false,
+    overview:
+      "An offline-first wilderness companion for independent trekkers. Connects planning, navigation, safety uncertainty rules, and ecological exploration around one unified journey context.",
+    tags: ["Mobile App", "Offline-First", "Design System", "Product Strategy", "Wilderness UX"],
+  },
 ];

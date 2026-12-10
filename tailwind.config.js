@@ -12,6 +12,7 @@ export default {
         mono: ['Inter', 'ui-monospace', 'SFMono-Regular', 'Menlo', 'Monaco', 'Consolas', 'monospace'],
         handwriting: ['Caveat', 'cursive'],
         'redaction-35': ['"Redaction 35"', 'serif'],
+        'noto-serif': ['"Noto Serif"', 'Georgia', 'serif'],
       },
       colors: {
         'bg-primary': 'var(--bg-primary)',
