@@ -31,7 +31,7 @@ export default function Projects() {
 
         {/* Projects Grid: 2-column layout matching Selected Work with 100ms stagger */}
         <ScrollReveal container stagger={0.1} className="grid grid-cols-1 md:grid-cols-2 gap-x-6 gap-y-12">
-          {projects.map((project) => (
+          {projects.filter((project) => project.listed !== false).map((project) => (
             <ScrollRevealItem as="article" key={project.id}>
               <Link
                 to={`/work/${project.id}`}

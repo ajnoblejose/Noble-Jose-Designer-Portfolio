@@ -6,6 +6,7 @@ import Footer from './components/layout/Footer';
 import Home from './pages/Home';
 import CaseStudy from './pages/CaseStudy';
 import TrailOSCaseStudy from './pages/TrailOSCaseStudy';
+import NavoraCaseStudy from './pages/NavoraCaseStudy';
 import Projects from './pages/Projects';
 import Button from './components/ui/Button';
 
@@ -38,6 +39,7 @@ export default function App() {
               <Route path="/projects" element={<Projects />} />
               <Route path="/work/trailos" element={<TrailOSCaseStudy />} />
               <Route path="/projects/trailos" element={<TrailOSCaseStudy />} />
+              <Route path="/work/navora" element={<NavoraCaseStudy />} />
               <Route path="/work/:id" element={<CaseStudy />} />
               <Route
                 path="*"

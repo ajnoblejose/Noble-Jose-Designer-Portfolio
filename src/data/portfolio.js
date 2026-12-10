@@ -347,8 +347,20 @@ export const projects = [
     tools: ["Figma", "Design Systems", "Offline UX", "Interactive Prototyping"],
     accent: "#16866B",
     featured: false,
+    listed: false,
     overview:
       "An offline-first wilderness companion for independent trekkers. Connects planning, navigation, safety uncertainty rules, and ecological exploration around one unified journey context.",
     tags: ["Mobile App", "Offline-First", "Design System", "Product Strategy", "Wilderness UX"],
+  },
+  {
+    id: "navora",
+    title: "Navora",
+    subtitle: "Adventure, simplified.",
+    category: "Mobile · Outdoor UX · Product Design",
+    role: "End-to-end product design & prototyping",
+    image: "/navora/cover.jpg",
+    liveUrl: "https://trekwithnavora.vercel.app/",
+    overview:
+      "An independent product design project and functional mobile-first web prototype for finding a trek, preparing for the route, and recording an experience worth sharing.",
   },
 ];
