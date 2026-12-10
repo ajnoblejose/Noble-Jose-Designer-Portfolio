@@ -38,7 +38,6 @@ export default function SelectedWork() {
           className="grid grid-cols-1 md:grid-cols-2 gap-x-6 gap-y-12"
         >
           {projects
-            .filter((project) => project.featured !== false)
             .slice(0, 4)
             .map((project) => (
             <ScrollRevealItem as="article" key={project.id}>

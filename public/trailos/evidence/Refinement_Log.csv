@@ -1,7 +1,0 @@
-Issue,Severity,Previous state,Refinement,Verification,Remaining work
-A01,S4,Last fix displayed when no saved position exists,Separate no-position states in live HTML and four SVG references,Passed both themes in Chromium and SVG inspection,Native GPS and expert review
-A02,S3,Focus lost when pace changes,Control focus restoration and heading focus on navigation,Passed pace select and numeric Tab/Shift+Tab,Full keyboard and assistive technology audit
-A03,S2,114x36 Browse all reference target,114x48 target with adjacent mapped bounds adjusted,Geometry and responsive button checks passed,Native Figma implementation
-A04,S3,Static artwork lacks full nonvisual equivalence,Semantic primary UI with labels and map captions,Source and Chromium interaction checks,Manual screen reader and full content-equivalence audit
-A05,S3,Scaled hotspots below Atlas target,Responsive native controls with minimum 48px height and wrapping,96 representative core screen/theme/width checks passed,Physical-device testing and all edge combinations
-A08,S3,Static and calculated state divergence,Single model for live view and lab plus separate static reference,Exercised timeline GPS safety and save regressions passed,Remaining product details and native Figma logic

@@ -1,4 +1,8 @@
 {
+  "redirects": [
+    { "source": "/work/trailos", "destination": "/work/navora", "permanent": true },
+    { "source": "/projects/trailos", "destination": "/work/navora", "permanent": true }
+  ],
   "rewrites": [
     {
       "source": "/(.*)",
