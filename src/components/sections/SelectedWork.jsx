@@ -3,6 +3,10 @@ import { ArrowUpRight } from 'lucide-react';
 import ScrollReveal, { ScrollRevealItem } from '../ui/ScrollReveal';
 import { projects } from '../../data/portfolio';
 
+const selectedProjects = ['navora', 'rental-inspect', 'seahouse-villas', 'physiomate']
+  .map((id) => projects.find((project) => project.id === id))
+  .filter(Boolean);
+
 export default function SelectedWork() {
   return (
     <section id="work" className="py-20 sm:py-28 px-6">
@@ -37,9 +41,7 @@ export default function SelectedWork() {
           stagger={0.1}
           className="grid grid-cols-1 md:grid-cols-2 gap-x-6 gap-y-12"
         >
-          {projects
-            .slice(0, 4)
-            .map((project) => (
+          {selectedProjects.map((project) => (
             <ScrollRevealItem as="article" key={project.id}>
               <Link
                 to={`/work/${project.id}`}
