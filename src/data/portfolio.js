@@ -340,7 +340,7 @@ export const projects = [
     subtitle: "Adventure, simplified.",
     category: "Mobile · Outdoor UX · Product Design",
     role: "End-to-end product design & prototyping",
-    image: "/navora/cover.jpg",
+    image: "/navora/navora-cover-v2.webp",
     liveUrl: "https://trekwithnavora.vercel.app/",
     overview:
       "An independent product design project and functional mobile-first web prototype for finding a trek, preparing for the route, and recording an experience worth sharing.",

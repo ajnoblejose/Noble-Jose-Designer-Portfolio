@@ -92,7 +92,7 @@ export default function NavoraCaseStudy() {
             <ScrollRevealItem className="mt-7"><LivePrototypeButton /></ScrollRevealItem>
           </ScrollReveal>
           <ScrollReveal>
-            <img src={navora.image} alt="Navora Discover and Trek Details screens over a misty mountain ridge" width="1200" height="900" fetchpriority="high" className="block w-full rounded-[24px] bg-[#0F130F]" />
+            <img src={navora.image} alt="Navora Discover screen on a handheld phone beside the tagline Adventure, simplified." width="1200" height="900" fetchpriority="high" className="block w-full rounded-[24px] bg-[#0F130F]" />
           </ScrollReveal>
         </header>
 
