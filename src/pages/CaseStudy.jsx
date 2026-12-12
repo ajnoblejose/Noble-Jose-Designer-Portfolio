@@ -1,20 +1,22 @@
 import { useParams, Link, useNavigate } from 'react-router-dom';
 import { useEffect } from 'react';
 import { ArrowLeft, ArrowRight } from 'lucide-react';
-import { projects } from '../data/portfolio';
+import { projects, publicProjects } from '../data/portfolio';
 import Button from '../components/ui/Button';
 
 export default function CaseStudy() {
   const { id } = useParams();
   const navigate = useNavigate();
   const project = projects.find((p) => p.id === id);
-  const currentIndex = projects.findIndex((p) => p.id === id);
+  const currentIndex = publicProjects.findIndex((p) => p.id === id);
 
   const nextProject =
-    currentIndex !== -1 ? projects[(currentIndex + 1) % projects.length] : null;
+    currentIndex !== -1
+      ? publicProjects[(currentIndex + 1) % publicProjects.length]
+      : null;
   const prevProject =
     currentIndex !== -1
-      ? projects[(currentIndex - 1 + projects.length) % projects.length]
+      ? publicProjects[(currentIndex - 1 + publicProjects.length) % publicProjects.length]
       : null;
 
   useEffect(() => {

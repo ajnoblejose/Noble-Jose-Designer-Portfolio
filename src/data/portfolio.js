@@ -346,3 +346,15 @@ export const projects = [
       "An independent product design project and functional mobile-first web prototype for finding a trek, preparing for the route, and recording an experience worth sharing.",
   },
 ];
+
+// Shared ordered selection of public projects displayed across homepage and All Projects
+export const PUBLIC_PROJECT_IDS = [
+  "navora",
+  "rental-inspect",
+  "seahouse-villas",
+  "physiomate",
+];
+
+export const publicProjects = PUBLIC_PROJECT_IDS.map((id) =>
+  projects.find((project) => project.id === id)
+).filter(Boolean);

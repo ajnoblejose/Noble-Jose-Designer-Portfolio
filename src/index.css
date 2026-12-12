@@ -90,6 +90,12 @@ hr.editorial-rule {
   --work-dot-color: rgba(38, 72, 34, 0.16);
 }
 
+.work-bento-card[data-project="logicplum-future"] {
+  --work-hover-bg: linear-gradient(135deg, #F0ECFF 0%, #E0D8FE 100%);
+  --work-hover-border: rgba(89, 56, 245, 0.22);
+  --work-dot-color: rgba(89, 56, 245, 0.16);
+}
+
 .work-bento-card[data-project="navora"] {
   --work-hover-bg: linear-gradient(135deg, #EBF1E7 0%, #DAE6D2 100%);
   --work-hover-border: rgba(45, 84, 42, 0.22);
@@ -112,6 +118,12 @@ hr.editorial-rule {
   --work-hover-bg: linear-gradient(135deg, #EAF3FC 0%, #D6E7FA 100%);
   --work-hover-border: rgba(37, 99, 235, 0.22);
   --work-dot-color: rgba(37, 99, 235, 0.15);
+}
+
+.dark .work-bento-card[data-project="logicplum-future"] {
+  --work-hover-bg: linear-gradient(135deg, #16112B 0%, #261B4D 100%);
+  --work-hover-border: rgba(139, 92, 246, 0.28);
+  --work-dot-color: rgba(167, 139, 250, 0.18);
 }
 
 .dark .work-bento-card[data-project="navora"] {
