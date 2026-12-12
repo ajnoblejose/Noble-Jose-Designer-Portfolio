@@ -82,3 +82,73 @@ hr.editorial-rule {
   margin-top: 0;
   margin-bottom: 0;
 }
+
+/* Scoped Selected Work bento card themes & pixel-dot texture */
+.work-bento-card {
+  --work-hover-bg: linear-gradient(135deg, #EBF1E7 0%, #DAE6D2 100%);
+  --work-hover-border: rgba(45, 84, 42, 0.2);
+  --work-dot-color: rgba(38, 72, 34, 0.16);
+}
+
+.work-bento-card[data-project="navora"] {
+  --work-hover-bg: linear-gradient(135deg, #EBF1E7 0%, #DAE6D2 100%);
+  --work-hover-border: rgba(45, 84, 42, 0.22);
+  --work-dot-color: rgba(38, 72, 34, 0.16);
+}
+
+.work-bento-card[data-project="rental-inspect"] {
+  --work-hover-bg: linear-gradient(135deg, #E7F3ED 0%, #D3EBDF 100%);
+  --work-hover-border: rgba(5, 150, 105, 0.22);
+  --work-dot-color: rgba(5, 150, 105, 0.16);
+}
+
+.work-bento-card[data-project="seahouse-villas"] {
+  --work-hover-bg: linear-gradient(135deg, #F5EFE6 0%, #EADFCE 100%);
+  --work-hover-border: rgba(166, 124, 70, 0.24);
+  --work-dot-color: rgba(166, 124, 70, 0.17);
+}
+
+.work-bento-card[data-project="physiomate"] {
+  --work-hover-bg: linear-gradient(135deg, #EAF3FC 0%, #D6E7FA 100%);
+  --work-hover-border: rgba(37, 99, 235, 0.22);
+  --work-dot-color: rgba(37, 99, 235, 0.15);
+}
+
+.dark .work-bento-card[data-project="navora"] {
+  --work-hover-bg: linear-gradient(135deg, #101E15 0%, #1B3824 100%);
+  --work-hover-border: rgba(163, 217, 119, 0.24);
+  --work-dot-color: rgba(195, 232, 92, 0.18);
+}
+
+.dark .work-bento-card[data-project="rental-inspect"] {
+  --work-hover-bg: linear-gradient(135deg, #0D1E19 0%, #123B2F 100%);
+  --work-hover-border: rgba(16, 185, 129, 0.26);
+  --work-dot-color: rgba(52, 211, 153, 0.18);
+}
+
+.dark .work-bento-card[data-project="seahouse-villas"] {
+  --work-hover-bg: linear-gradient(135deg, #1F1811 0%, #3A2A1A 100%);
+  --work-hover-border: rgba(197, 155, 99, 0.26);
+  --work-dot-color: rgba(214, 173, 114, 0.18);
+}
+
+.dark .work-bento-card[data-project="physiomate"] {
+  --work-hover-bg: linear-gradient(135deg, #0E172A 0%, #162D56 100%);
+  --work-hover-border: rgba(59, 130, 246, 0.28);
+  --work-dot-color: rgba(96, 165, 250, 0.18);
+}
+
+.work-bento-hover-bg {
+  background: var(--work-hover-bg);
+}
+
+.work-bento-hover-border {
+  border-color: var(--work-hover-border);
+}
+
+.work-bento-pixel-dots {
+  background-image: radial-gradient(var(--work-dot-color) 1.25px, transparent 1.25px);
+  background-size: 12px 12px;
+  mask-image: radial-gradient(ellipse 85% 85% at 78% 72%, rgba(0, 0, 0, 0.95) 0%, rgba(0, 0, 0, 0.45) 52%, transparent 90%);
+  -webkit-mask-image: radial-gradient(ellipse 85% 85% at 78% 72%, rgba(0, 0, 0, 0.95) 0%, rgba(0, 0, 0, 0.45) 52%, transparent 90%);
+}
