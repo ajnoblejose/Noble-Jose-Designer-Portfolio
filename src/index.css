@@ -164,3 +164,43 @@ hr.editorial-rule {
   mask-image: radial-gradient(ellipse 85% 85% at 78% 72%, rgba(0, 0, 0, 0.95) 0%, rgba(0, 0, 0, 0.45) 52%, transparent 90%);
   -webkit-mask-image: radial-gradient(ellipse 85% 85% at 78% 72%, rgba(0, 0, 0, 0.95) 0%, rgba(0, 0, 0, 0.45) 52%, transparent 90%);
 }
+
+/* Global Custom Cursor native-hide rules (activated only when CustomCursor initializes on fine-pointer non-reduced-motion devices) */
+@media (hover: hover) and (pointer: fine) {
+  html.custom-cursor-active,
+  html.custom-cursor-active body,
+  html.custom-cursor-active a,
+  html.custom-cursor-active button,
+  html.custom-cursor-active [role="button"],
+  html.custom-cursor-active [role="link"],
+  html.custom-cursor-active summary,
+  html.custom-cursor-active label,
+  html.custom-cursor-active select,
+  html.custom-cursor-active input[type="button"],
+  html.custom-cursor-active input[type="submit"],
+  html.custom-cursor-active input[type="reset"],
+  html.custom-cursor-active input[type="checkbox"],
+  html.custom-cursor-active input[type="radio"],
+  html.custom-cursor-active input[type="range"],
+  html.custom-cursor-active input[type="file"],
+  html.custom-cursor-active .cursor-pointer,
+  html.custom-cursor-active *:not(input[type="text"]):not(input[type="email"]):not(input[type="search"]):not(input[type="password"]):not(input[type="url"]):not(input[type="tel"]):not(input[type="number"]):not(textarea):not([contenteditable="true"]):not([data-cursor="native"]) {
+    cursor: none !important;
+  }
+
+  html.custom-cursor-active input[type="text"],
+  html.custom-cursor-active input[type="email"],
+  html.custom-cursor-active input[type="search"],
+  html.custom-cursor-active input[type="password"],
+  html.custom-cursor-active input[type="url"],
+  html.custom-cursor-active input[type="tel"],
+  html.custom-cursor-active input[type="number"],
+  html.custom-cursor-active textarea,
+  html.custom-cursor-active [contenteditable="true"] {
+    cursor: text !important;
+  }
+
+  html.custom-cursor-active [data-cursor="native"] {
+    cursor: auto !important;
+  }
+}

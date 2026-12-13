@@ -8,6 +8,7 @@ import CaseStudy from './pages/CaseStudy';
 import NavoraCaseStudy from './pages/NavoraCaseStudy';
 import Projects from './pages/Projects';
 import Button from './components/ui/Button';
+import CustomCursor from './components/ui/CustomCursor';
 
 function ScrollToTop() {
   const { pathname } = useLocation();
@@ -23,6 +24,7 @@ export default function App() {
   return (
     <ThemeProvider>
       <BrowserRouter>
+        <CustomCursor />
         <ScrollToTop />
         <div
           className="min-h-screen flex flex-col selection:bg-[var(--accent)] selection:text-white"
