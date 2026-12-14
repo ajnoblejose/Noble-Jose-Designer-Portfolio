@@ -16,6 +16,17 @@ export default function Navbar() {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
   const location = useLocation();
 
+  const isWorkRoute =
+    location.pathname === '/projects' ||
+    location.pathname.startsWith('/projects/') ||
+    location.pathname.startsWith('/work/');
+
+  const effectiveActiveSection = isWorkRoute
+    ? 'work'
+    : location.pathname === '/'
+      ? activeSection
+      : '';
+
   // Active section scroll spy
   useEffect(() => {
     if (location.pathname !== '/') {
@@ -131,9 +142,9 @@ export default function Navbar() {
         </Link>
 
         {/* Centre: Work, About, Experience, Contact */}
-        <div className="hidden md:flex items-center gap-8 text-sm font-medium">
+        <div className="hidden md:flex items-center gap-8 text-sm">
           {navItems.map((item) => {
-            const isActive = activeSection === item.id;
+            const isActive = effectiveActiveSection === item.id;
             return (
               <a
                 key={item.id}
@@ -142,8 +153,8 @@ export default function Navbar() {
                 aria-current={isActive ? 'page' : undefined}
                 className={`transition-colors duration-150 py-1 focus:outline-none focus-visible:ring-1 focus-visible:ring-[var(--accent)] rounded ${
                   isActive
-                    ? 'text-[var(--text-primary)] font-semibold'
-                    : 'text-[var(--text-muted)] hover:text-[var(--text-primary)]'
+                    ? 'text-[#16866B] font-semibold'
+                    : 'font-medium text-[var(--text-muted)] hover:text-[var(--text-primary)]'
                 }`}
               >
                 {item.label}
@@ -188,17 +199,17 @@ export default function Navbar() {
           className="md:hidden border-b border-black/[0.06] dark:border-white/[0.08] bg-[rgba(255,255,255,0.92)] dark:bg-[rgba(8,11,10,0.92)] backdrop-blur-[20px] backdrop-saturate-[150%] px-6 py-4 flex flex-col gap-2 animate-in fade-in slide-in-from-top-2 duration-150"
         >
           {navItems.map((item) => {
-            const isActive = activeSection === item.id;
+            const isActive = effectiveActiveSection === item.id;
             return (
               <a
                 key={item.id}
                 href={item.href}
                 onClick={(e) => handleNavClick(e, item)}
                 aria-current={isActive ? 'page' : undefined}
-                className={`py-2 text-sm font-medium transition-colors ${
+                className={`py-2 text-sm transition-colors ${
                   isActive
-                    ? 'text-[var(--text-primary)] font-semibold'
-                    : 'text-[var(--text-muted)] hover:text-[var(--text-primary)]'
+                    ? 'text-[#16866B] font-semibold'
+                    : 'font-medium text-[var(--text-muted)] hover:text-[var(--text-primary)]'
                 }`}
               >
                 {item.label}
