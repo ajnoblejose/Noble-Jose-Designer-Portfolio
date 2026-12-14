@@ -3,6 +3,7 @@ import { useEffect } from 'react';
 import { ArrowLeft, ArrowRight } from 'lucide-react';
 import { projects, publicProjects } from '../data/portfolio';
 import Button from '../components/ui/Button';
+import StickyBackNavigation from '../components/ui/StickyBackNavigation';
 
 export default function CaseStudy() {
   const { id } = useParams();
@@ -39,21 +40,12 @@ export default function CaseStudy() {
   }
 
   return (
-    <article className="pt-28 pb-24 px-6 sm:px-[6%] lg:px-[9%]">
-      <div className="max-w-[1200px] mx-auto">
-        {/* Navigation Breadcrumb */}
-        <div className="mb-10">
-          <Link
-            to="/#work"
-            className="inline-flex items-center gap-2 text-sm text-[var(--text-muted)] hover:text-[var(--text-primary)] transition-colors"
-          >
-            <ArrowLeft size={14} />
-            <span>Back to selected work</span>
-          </Link>
-        </div>
-
-        {/* Case Study Header */}
-        <header className="max-w-3xl mb-12">
+    <div className="sticky-nav-page pt-[65px]">
+      <StickyBackNavigation label="All projects" to="/projects" />
+      <article className="pt-10 sm:pt-14 pb-24 px-6 sm:px-[6%] lg:px-[9%]">
+        <div className="max-w-[1200px] mx-auto">
+          {/* Case Study Header */}
+          <header className="max-w-3xl mb-12">
           <div className="text-sm text-[var(--text-muted)] mb-3">
             {project.category}
           </div>
@@ -194,7 +186,8 @@ export default function CaseStudy() {
             </Link>
           )}
         </div>
-      </div>
-    </article>
+        </div>
+      </article>
+    </div>
   );
 }

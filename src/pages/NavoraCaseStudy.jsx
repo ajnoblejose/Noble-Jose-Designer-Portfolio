@@ -1,6 +1,6 @@
-import { Link } from 'react-router-dom';
-import { ArrowLeft, ArrowUpRight, Bookmark, Compass, UserRound } from 'lucide-react';
+import { ArrowUpRight, Bookmark, Compass, UserRound } from 'lucide-react';
 import Button from '../components/ui/Button';
+import StickyBackNavigation from '../components/ui/StickyBackNavigation';
 import ScrollReveal, { ScrollRevealItem } from '../components/ui/ScrollReveal';
 import { projects } from '../data/portfolio';
 
@@ -73,15 +73,11 @@ function LivePrototypeButton() {
 
 export default function NavoraCaseStudy() {
   return (
-    <main className="editorial-container pb-12 pt-28 sm:pt-36">
-      <article aria-labelledby="navora-title">
-        <ScrollReveal>
-          <Link to="/projects" className="inline-flex items-center gap-2 rounded-sm text-sm font-medium text-[var(--text-muted)] hover:text-[var(--text-primary)] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[var(--accent)]">
-            <ArrowLeft size={16} aria-hidden="true" /> All projects
-          </Link>
-        </ScrollReveal>
-
-        <header className="grid items-center gap-10 pb-12 pt-9 sm:pb-16 md:grid-cols-[minmax(0,0.9fr)_minmax(0,1.1fr)] lg:gap-14">
+    <div className="sticky-nav-page pt-[65px]">
+      <StickyBackNavigation label="All projects" to="/projects" />
+      <main className="editorial-container pb-12 pt-8 sm:pt-12">
+        <article aria-labelledby="navora-title">
+          <header className="grid items-center gap-10 pb-12 pt-2 sm:pb-16 md:grid-cols-[minmax(0,0.9fr)_minmax(0,1.1fr)] lg:gap-14">
           <ScrollReveal container>
             <ScrollRevealItem className="mb-4 text-sm font-medium text-[var(--text-muted)]">{navora.category}</ScrollRevealItem>
             <ScrollRevealItem>
@@ -278,6 +274,7 @@ export default function NavoraCaseStudy() {
           </ScrollReveal>
         </Section>
       </article>
-    </main>
+      </main>
+    </div>
   );
 }

@@ -66,6 +66,11 @@ body {
   scroll-margin-top: 100px;
 }
 
+/* Account for combined fixed header (65px) and sticky back navigation (49px) on internal pages */
+.sticky-nav-page [id] {
+  scroll-margin-top: 132px;
+}
+
 /* Framed container styling */
 .editorial-container {
   max-width: 1140px;
