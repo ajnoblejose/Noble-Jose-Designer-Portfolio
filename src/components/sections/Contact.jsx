@@ -5,19 +5,19 @@ export default function Contact() {
   return (
     <section
       id="contact"
-      className="w-full bg-[#000000] dark:bg-[#FFFFFF] py-24 sm:py-32 lg:py-36 px-6 transition-colors duration-300 overflow-hidden"
+      className="w-full py-24 sm:py-32 lg:py-36 px-6 transition-colors duration-300 overflow-hidden"
     >
       <div className="editorial-container">
         <ScrollReveal className="w-full">
-          {/* Section label: inherits typography from About Me label, theme-inverted */}
-          <span className="text-base sm:text-lg text-neutral-400 dark:text-neutral-500 font-normal leading-relaxed mb-4 sm:mb-6 block transition-colors duration-300">
+          {/* Section label */}
+          <span className="text-base sm:text-lg text-[var(--text-muted)] font-normal leading-relaxed mb-4 sm:mb-6 block transition-colors duration-300">
             Contact
           </span>
 
           {/* Main heading: Let's build something meaningful together. */}
-          <h2 className="text-3xl sm:text-5xl md:text-6xl lg:text-[68px] font-bold tracking-tight text-white dark:text-[#111111] leading-[1.1] mb-8 sm:mb-10 max-w-4xl transition-colors duration-300">
+          <h2 className="text-3xl sm:text-5xl md:text-6xl lg:text-[68px] font-bold tracking-tight text-[var(--text-primary)] leading-[1.1] mb-8 sm:mb-10 max-w-4xl transition-colors duration-300">
             Let&apos;s build something{' '}
-            <span className="text-[#785AFF] dark:text-[#5938F5] transition-colors duration-300">
+            <span className="text-[#5938F5] dark:text-[#785AFF] transition-colors duration-300">
               meaningful
             </span>{' '}
             together.
@@ -27,7 +27,7 @@ export default function Contact() {
           <div className="mb-10 sm:mb-12">
             <a
               href="mailto:ajninck@gmail.com"
-              className="text-xl sm:text-2xl md:text-3xl font-medium text-white/90 hover:text-white dark:text-[#111111]/90 dark:hover:text-[#111111] transition-colors duration-300 underline-offset-8 decoration-white/30 hover:decoration-white dark:decoration-[#111111]/30 dark:hover:decoration-[#111111] hover:underline inline-block focus:outline-none focus-visible:ring-2 focus-visible:ring-[#785AFF] dark:focus-visible:ring-[#5938F5] rounded"
+              className="text-xl sm:text-2xl md:text-3xl font-medium text-[var(--text-primary)]/90 hover:text-[var(--text-primary)] transition-colors duration-300 underline-offset-8 decoration-black/25 hover:decoration-black dark:decoration-white/30 dark:hover:decoration-white hover:underline inline-block focus:outline-none focus-visible:ring-2 focus-visible:ring-[#5938F5] dark:focus-visible:ring-[#785AFF] rounded"
               aria-label="Send email to ajninck@gmail.com"
             >
               ajninck@gmail.com
@@ -52,15 +52,15 @@ export default function Contact() {
               />
             </a>
 
-            {/* Instagram: Secondary outlined pill button adapting to theme */}
+            {/* Instagram: Secondary outlined pill button adapting cleanly to light/dark canvas */}
             <a
               href="https://www.instagram.com/jnr.landloper/"
               target="_blank"
               rel="noopener noreferrer"
-              className="group inline-flex items-center gap-2.5 px-6 py-3.5 rounded-full border border-white/20 hover:border-white/40 text-white hover:bg-white/10 dark:border-[#111111]/20 dark:hover:border-[#111111]/50 dark:text-[#111111] dark:hover:bg-[#111111]/5 text-sm font-medium transition-all duration-300 [transition-timing-function:cubic-bezier(0.22,1,0.36,1)] focus:outline-none focus-visible:ring-2 focus-visible:ring-[#5938F5]"
+              className="group inline-flex items-center gap-2.5 px-6 py-3.5 rounded-full border border-black/15 hover:border-black/35 text-[#111111] hover:bg-black/5 dark:border-white/20 dark:hover:border-white/40 dark:text-white dark:hover:bg-white/10 text-sm font-medium transition-all duration-300 [transition-timing-function:cubic-bezier(0.22,1,0.36,1)] focus:outline-none focus-visible:ring-2 focus-visible:ring-[#5938F5] dark:focus-visible:ring-[#785AFF]"
               aria-label="View Instagram profile (opens in new tab)"
             >
-              <Instagram size={16} className="text-white dark:text-[#111111] transition-colors duration-300" />
+              <Instagram size={16} className="text-[#111111] dark:text-white transition-colors duration-300" />
               <span>Instagram</span>
               <ArrowUpRight
                 size={16}

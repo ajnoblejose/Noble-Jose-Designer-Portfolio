@@ -20,7 +20,7 @@ const iconMap = {
 
 export default function WhatIDo() {
   return (
-    <section id="services" className="py-20 sm:py-28 px-6 border-t border-[var(--border)]">
+    <section id="services" className="py-20 sm:py-28 px-6">
       <div className="editorial-container">
         {/* Section Header: Matching typography with Selected Work */}
         <ScrollReveal className="max-w-2xl mb-12 sm:mb-16">

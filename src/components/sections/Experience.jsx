@@ -3,7 +3,7 @@ import { professionalJourney } from '../../data/portfolio';
 
 export default function Experience() {
   return (
-    <section id="experience" className="py-20 sm:py-28 px-6 border-t border-[var(--border)]">
+    <section id="experience" className="py-20 sm:py-28 px-6">
       <div className="editorial-container">
         {/* Section Header: Matching typography with previous sections */}
         <ScrollReveal className="max-w-2xl mb-12 sm:mb-16">

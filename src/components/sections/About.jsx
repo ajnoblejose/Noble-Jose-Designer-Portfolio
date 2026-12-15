@@ -4,7 +4,7 @@ import { aboutMe, personalInfo } from '../../data/portfolio';
 
 export default function About() {
   return (
-    <section id="about" className="py-20 sm:py-28 px-6 border-t border-[var(--border)]">
+    <section id="about" className="py-20 sm:py-28 px-6">
       <div className="editorial-container">
         {/* Two-column layout: Large personal portrait on the left, vertically centred content on the right */}
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-16 items-center">

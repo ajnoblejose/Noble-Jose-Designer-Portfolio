@@ -14,7 +14,7 @@
 @tailwind utilities;
 
 :root {
-  --bg-primary: #F8F8F7;
+  --bg-primary: #F7F9F7;
   --bg-secondary: #EFEFEF;
   --bg-card: #FFFFFF;
   --text-primary: #111111;
@@ -27,7 +27,7 @@
 }
 
 .dark {
-  --bg-primary: #0D0D0D;
+  --bg-primary: #080B0A;
   --bg-secondary: #171717;
   --bg-card: #1C1C1C;
   --text-primary: #F8F8F7;

@@ -111,7 +111,7 @@ export default function Hero() {
       onMouseMove={handleMouseMove}
       onMouseEnter={handleMouseEnter}
       onMouseLeave={handleMouseLeave}
-      className="relative w-full min-h-[92vh] sm:min-h-screen pt-32 sm:pt-40 md:pt-44 pb-20 sm:pb-28 px-6 flex flex-col justify-center items-center overflow-hidden bg-[#F7F9F7] dark:bg-[#080B0A] transition-colors duration-300 border-b border-black/[0.04] dark:border-white/[0.04]"
+      className="relative w-full min-h-[92vh] sm:min-h-screen pt-32 sm:pt-40 md:pt-44 pb-20 sm:pb-28 px-6 flex flex-col justify-center items-center overflow-hidden bg-[var(--bg-primary)] transition-colors duration-300"
     >
       {/* 1. Subtle Grain Texture */}
       <div
