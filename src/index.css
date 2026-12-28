@@ -125,6 +125,12 @@ hr.editorial-rule {
   --work-dot-color: rgba(37, 99, 235, 0.15);
 }
 
+.work-bento-card[data-card-theme="education"] {
+  --work-hover-bg: linear-gradient(135deg, #EBEEEC 0%, #E1E6E3 100%);
+  --work-hover-border: rgba(20, 34, 29, 0.12);
+  --work-dot-color: rgba(20, 34, 29, 0.14);
+}
+
 .dark .work-bento-card[data-project="logicplum-future"] {
   --work-hover-bg: linear-gradient(135deg, #16112B 0%, #261B4D 100%);
   --work-hover-border: rgba(139, 92, 246, 0.28);
@@ -153,6 +159,12 @@ hr.editorial-rule {
   --work-hover-bg: linear-gradient(135deg, #0E172A 0%, #162D56 100%);
   --work-hover-border: rgba(59, 130, 246, 0.28);
   --work-dot-color: rgba(96, 165, 250, 0.18);
+}
+
+.dark .work-bento-card[data-card-theme="education"] {
+  --work-hover-bg: linear-gradient(135deg, #1E2220 0%, #242926 100%);
+  --work-hover-border: rgba(255, 255, 255, 0.14);
+  --work-dot-color: rgba(255, 255, 255, 0.14);
 }
 
 .work-bento-hover-bg {

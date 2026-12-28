@@ -141,8 +141,8 @@ export default function Navbar() {
           </span>
         </Link>
 
-        {/* Centre: Work, About, Experience, Contact */}
-        <div className="hidden md:flex items-center gap-8 text-sm">
+        {/* Centre: Work, About, Experience, Contact, Resume */}
+        <div className="hidden md:flex items-center gap-6 lg:gap-8 text-sm">
           {navItems.map((item) => {
             const isActive = effectiveActiveSection === item.id;
             return (
@@ -161,6 +161,21 @@ export default function Navbar() {
               </a>
             );
           })}
+          <a
+            href="/resume.pdf"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex items-center gap-1 font-medium text-[var(--text-muted)] hover:text-[var(--text-primary)] transition-colors duration-150 py-1 focus:outline-none focus-visible:ring-1 focus-visible:ring-[var(--accent)] rounded group"
+            aria-label="Open Noble Jose's résumé PDF in a new tab"
+          >
+            <span>Resume</span>
+            <span
+              aria-hidden="true"
+              className="inline-block transition-transform duration-150 group-hover:translate-x-0.5 group-hover:-translate-y-0.5"
+            >
+              ↗
+            </span>
+          </a>
         </div>
 
         {/* Right: Available for work indicator & minimal theme toggle */}
@@ -216,6 +231,17 @@ export default function Navbar() {
               </a>
             );
           })}
+          <a
+            href="/resume.pdf"
+            target="_blank"
+            rel="noopener noreferrer"
+            onClick={() => setMobileMenuOpen(false)}
+            className="py-2 text-sm font-medium text-[var(--text-muted)] hover:text-[var(--text-primary)] transition-colors inline-flex items-center gap-1"
+            aria-label="Open Noble Jose's résumé PDF in a new tab"
+          >
+            <span>Resume</span>
+            <span aria-hidden="true">↗</span>
+          </a>
 
           <div className="pt-3 mt-1 border-t border-[var(--border)] flex items-center justify-between text-xs text-[var(--text-muted)]">
             <div className="flex items-center gap-2">

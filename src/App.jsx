@@ -7,6 +7,7 @@ import Home from './pages/Home';
 import CaseStudy from './pages/CaseStudy';
 import NavoraCaseStudy from './pages/NavoraCaseStudy';
 import Projects from './pages/Projects';
+import Trekking from './pages/Trekking';
 import Button from './components/ui/Button';
 import CustomCursor from './components/ui/CustomCursor';
 
@@ -46,6 +47,7 @@ export default function App() {
             <Routes>
               <Route path="/" element={<Home />} />
               <Route path="/projects" element={<Projects />} />
+              <Route path="/trekking" element={<Trekking />} />
               <Route path="/work/trailos" element={<Navigate to="/work/navora" replace />} />
               <Route path="/projects/trailos" element={<Navigate to="/work/navora" replace />} />
               <Route path="/work/navora" element={<NavoraCaseStudy />} />
